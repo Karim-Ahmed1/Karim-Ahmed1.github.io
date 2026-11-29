@@ -18,4 +18,5 @@ All writeups and notes published here are for educational and authorized securit
 
 ### Connect
 * **GitHub:** [Karim-Ahmed1](https://github.com/Karim-Ahmed1)
+* **Linked in** [Karim Ahmed](https://www.linkedin.com/in/karim-ahmed-3b17bb342)
 * **Hack The Box:** [0xp1v0t](https://profile.hackthebox.com/profile/019c3758-1eb5-72f6-896a-f5c63a7f27d9?utm_medium=copy_url)
